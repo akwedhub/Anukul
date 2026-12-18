@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#21060c">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="कुलदीप एवं अंशिका के शुभ विवाह के मंगल अवसर पर समस्त ढाका परिवार की ओर से सादर आमंत्रण।">
+<meta property="og:title" content="कुलदीप एवं अंशिका | शुभ विवाह">
+<meta property="og:description" content="9 मार्च 2027 को विवाह प्रीतिभोज में सपरिवार पधारें।">
+<title>कुलदीप एवं अंशिका — शुभ विवाह</title>
+<link rel="preload" href="assets/eczar-regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body class="closed">
+<audio id="music" src="assets/music.mp3" loop preload="none"></audio>
+<div class="entrance" id="entrance" role="dialog" aria-modal="true" aria-label="निमंत्रण का प्रवेश">
+  <div class="curtain left"></div><div class="curtain right"></div>
+  <div class="curtain-crown"></div>
+  <div class="glitter-vignette"></div><canvas id="glitter" aria-hidden="true"></canvas>
+  <div class="entrance-content" id="entrance-content">
+    <div class="gate-top"><span></span><p>॥ श्री गणेशाय नमः ॥</p><span></span></div>
+    <div class="gateway">
+      <div class="fine-frame"><div class="monogram">K<span>&amp;</span>A</div></div>
+      <p class="english-kicker">THE WEDDING OF</p>
+      <h1>कुलदीप <i>संग</i> अंशिका</h1>
+      <p class="gate-date">१० मार्च २०२७</p>
+      <div class="gate-guest" data-greeting>प्रिय अतिथि,</div>
+      <p class="gate-message">एक स्नेहिल निमंत्रण, सिर्फ आपके लिए।</p>
+    </div>
+    <div class="gate-actions">
+      <button id="open" class="seal" type="button"><span class="seal-mark"><span>K<span class="seal-amp">&amp;</span>A</span></span><span class="open-label">स्पर्श करें · निमंत्रण खोलें</span></button>
+      <button id="blow" class="subtle-button" type="button">फूँक से खोलें <span class="mic-icon" aria-hidden="true">◉</span></button>
+      <p id="mic-status" class="mic-status" role="status"></p>
+    </div>
+    <button id="silent" class="silent-button" type="button">बिना संगीत खोलें</button>
+  </div>
+</div>
+<main id="invitation" inert aria-hidden="true">
+  <section class="hero" id="home">
+    <div class="hero-picture"></div>
+    <div class="hero-dark"></div>
+    <canvas id="ambience" aria-hidden="true"></canvas>
+    <header class="hero-header"><a href="#home" class="brand" aria-label="मुखपृष्ठ">K<span>&amp;</span>A</a><button class="sound" id="sound" aria-pressed="false" type="button">♪ <span>संगीत</span></button></header>
+    <div class="hero-copy">
+      <p class="blessing">॥ श्री गणेशाय नमः ॥</p>
+      <p class="hero-pre">दो परिवारों का, एक पावन मिलन</p>
+      <h2 class="hero-names" tabindex="-1" id="hero-title"><span>कुलदीप</span><i>संग</i><span>अंशिका</span></h2>
+      <p class="latin-names">KULDEEP &amp; ANSHIKA</p>
+      <div class="hero-rule"><span></span>✦<span></span></div>
+      <p class="hero-date">बुधवार · 10 मार्च 2027</p>
+    </div>
+    <a class="scroll-cue" href="#letter"><span>स्नेहिल निमंत्रण पढ़ें</span><i aria-hidden="true"></i></a>
+  </section>
+  <section class="letter-section section" id="letter">
+    <div class="silk"></div><div class="section-content">
+      <p class="eyebrow">WITH LOVE &amp; BLESSINGS</p>
+      <h2>एक पत्र, आपके नाम</h2>
+      <div class="envelope-stage">
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div>
+          <article class="letter-paper" id="letter-paper">
+            <div class="paper-frame">
+              <p class="letter-symbol">✦</p>
+              <p class="letter-greeting" data-greeting>प्रिय अतिथि,</p>
+              <p>ईश्वर की असीम कृपा एवं बड़ों के आशीर्वाद से कुलदीप एवं अंशिका के शुभ विवाह के मंगल अवसर पर आपकी स्नेहपूर्ण उपस्थिति एवं आशीर्वाद की कामना है।</p>
+              <div class="paper-rule"></div>
+              <p class="letter-signature">सप्रेम,<br><strong>समस्त ढाका परिवार</strong></p>
+            </div>
+          </article>
+          <div class="envelope-pocket"></div>
+          <div class="envelope-flap"></div>
+          <span class="envelope-seal" aria-hidden="true">K&amp;A</span>
+        </div>
+      </div>
+      <button id="letter-toggle" class="thin-button" type="button" aria-expanded="false" aria-controls="letter-paper">पत्र खोलें</button>
+    </div>
+  </section>
+  <section class="family-section section" id="family">
+    <div class="family-frame"></div>
+    <div class="section-content family-content reveal">
+      <p class="eyebrow">THE FAMILIES</p>
+      <h2>स्नेहिल आमंत्रण</h2><div class="ornament">✧</div>
+      <div class="family-pair">
+        <div><p class="family-role">वर के माता-पिता</p><p class="parent-names">श्री पेमा राम ढाका<br>श्रीमती अंचुकी देवी</p><p class="family-relation">के सुपुत्र</p><h3>कुलदीप</h3></div>
+        <div class="family-join">संग</div>
+        <div><p class="family-role">वधू के माता-पिता</p><p class="parent-names">श्री राजेश अग्रवाल<br>श्रीमती आरती अग्रवाल</p><p class="family-relation">की सुपुत्री</p><h3>अंशिका</h3></div>
+      </div>
+    </div>
+  </section>
+  <section class="calendar-section section" id="calendar">
+    <div class="section-content reveal">
+      <p class="eyebrow">SAVE THE DATE</p>
+      <h2>शुभ विवाह की तिथि</h2>
+      <div class="calendar-shell">
+        <div class="calendar-top"><span>K</span><span class="calendar-tiny">◆</span><span>A</span></div>
+        <div class="calendar-paper" id="calendar-paper">
+          <div class="calendar-nav"><button type="button" id="prev-month" aria-label="पिछला महीना">‹</button><h3 id="month-title" aria-live="polite">March 2027</h3><button type="button" id="next-month" aria-label="अगला महीना">›</button></div>
+          <div class="calendar-grid" id="calendar-grid"></div>
+          <div class="date-key"><span><i></i>8–9 मार्च · कार्यक्रम</span><span><i></i>10 मार्च · विवाह</span></div>
+          <div class="calendar-bottom">10 · 03 · 2027</div>
+        </div>
+      </div>
+      <button class="thin-button" id="replay-calendar" type="button">कैलेंडर फिर पलटें</button>
+      <div class="countdown"><p id="count-title">शुभ विवाह में शेष</p><div class="count-grid"><div><b id="days">–</b><span>दिन</span></div><div><b id="hours">–</b><span>घंटे</span></div><div><b id="minutes">–</b><span>मिनट</span></div><div><b id="seconds">–</b><span>सेकंड</span></div></div></div>
+    </div>
+  </section>
+  <section class="events" id="functions">
+    <div class="section event-intro"><p class="eyebrow">THE CELEBRATIONS</p><h2>मांगलिक कार्यक्रम</h2><p>रंग, रस्में और असीम आनंद</p></div>
+    <article class="event haldi" id="haldi">
+      <div class="event-img"></div><div class="event-overlay"></div><div class="event-particles" aria-hidden="true"></div>
+      <div class="event-copy reveal"><p class="event-english">HALDI CEREMONY</p><div class="event-date"><b>08</b><span>मार्च 2027<br>सोमवार</span></div><h3>हल्दी समारोह</h3><p>हल्दी के रंग और रिश्तों की मिठास के साथ इस शुभ रस्म में आप सादर आमंत्रित हैं।</p><a class="thin-button" href="#feast">प्रीतिभोज का निमंत्रण</a></div>
+    </article>
+    <article class="event feast" id="feast">
+      <div class="event-img"></div><div class="event-overlay"></div><div class="event-particles" aria-hidden="true"></div>
+      <div class="event-copy reveal"><p class="event-english">WEDDING FEAST</p><div class="event-date"><b>09</b><span>मार्च 2027<br>मंगलवार</span></div><h3>विवाह प्रीतिभोज</h3><p class="event-time">दोपहर में</p><p class="event-venue">निज निवास, बरजंगसर</p><p>आपके आगमन से हमारे इस उत्सव की शोभा बढ़ेगी।</p><a class="thin-button" href="https://www.google.com/maps/search/?api=1&amp;query=%E0%A4%AC%E0%A4%B0%E0%A4%9C%E0%A4%82%E0%A4%97%E0%A4%B8%E0%A4%B0" target="_blank" rel="noopener noreferrer">बरजंगसर का नक्शा देखें</a></div>
+    </article>
+    <article class="event wedding" id="wedding">
+      <div class="event-img"></div><div class="event-overlay"></div><div class="event-particles" aria-hidden="true"></div>
+      <div class="event-copy reveal"><p class="event-english">THE WEDDING</p><div class="event-date"><b>10</b><span>मार्च 2027<br>बुधवार</span></div><h3>शुभ विवाह</h3><p>दो हृदयों का पावन मिलन, आपके स्नेह और आशीर्वाद के साथ।</p><a class="thin-button" href="#contact">शुभकामनाएँ भेजें</a></div>
+    </article>
+  </section>
+  <section class="contact-section section" id="contact">
+    <div class="section-content reveal"><div class="brand big-brand">K<span>&amp;</span>A</div><div class="ornament">✦</div><p class="eyebrow">WITH OPEN HEARTS</p><h2>सप्रेम आपकी प्रतीक्षा में</h2><p data-greeting>प्रिय अतिथि,</p><p>आपका स्नेह और आशीर्वाद हमारे लिए सबसे सुंदर उपहार है।</p><h3>समस्त ढाका परिवार</h3><p class="contact-number">संपर्क : कुलदीप <a href="tel:+917426861837">+91 74268 61837</a></p><div class="contact-actions"><a class="gold-button" href="https://wa.me/917426861837?text=%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9%20%E0%A4%95%E0%A5%80%20%E0%A4%B6%E0%A5%81%E0%A4%AD%E0%A4%95%E0%A4%BE%E0%A4%AE%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81%21" target="_blank" rel="noopener noreferrer">WhatsApp पर शुभकामनाएँ</a><button id="share" class="thin-button" type="button">निमंत्रण साझा करें</button></div><p class="status" id="share-status" role="status"></p><div class="footer-actions"><button id="personalize" class="text-button" type="button">व्यक्तिगत लिंक बनाएँ</button><button id="replay" class="text-button" type="button">प्रवेश फिर देखें</button></div></div>
+  </section>
+  <footer>कुलदीप एवं अंशिका <span>10 · 03 · 2027</span></footer>
+</main>
+<dialog id="maker" class="maker"><div class="maker-heading"><h2>व्यक्तिगत निमंत्रण</h2><button id="close-maker" type="button" aria-label="बंद करें">×</button></div><p>अतिथि का नाम लिखें और उनके लिए खास लिंक बनाएँ।</p><form id="guest-form"><label for="guest-name">अतिथि / परिवार का नाम</label><input id="guest-name" name="guest" maxlength="70" placeholder="जैसे: शर्मा परिवार" required><button class="gold-button" type="submit">व्यक्तिगत लिंक बनाएँ</button></form><div id="maker-result" hidden><label for="guest-link">अतिथि का लिंक</label><input id="guest-link" readonly type="url"><div class="maker-actions"><button id="copy-link" class="thin-button" type="button">लिंक कॉपी करें</button><button id="preview-link" class="thin-button" type="button">पूर्वावलोकन</button></div><p role="status" id="maker-status"></p></div></dialog>
+<noscript><style>.entrance{display:none!important}body{overflow:auto!important}</style><p style="text-align:center">कृपया पूर्ण अनुभव के लिए JavaScript चालू करें।</p></noscript>
+</body>
+</html>
